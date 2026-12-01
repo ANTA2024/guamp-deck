@@ -1,0 +1,26 @@
+== perfil por juego 01:35:32
+tap Jugar, Retro · PSP · mando 528 579
+pick 46 567
+pick 46 686
+pick 495 994
+['GB · RetroArch · gambatte · 32 KB · perfil: autostate fps', 'GB · RetroArch · gambatte · 32 KB · perfil: autostate fps']
+-- lanzar con perfil
+tap GB · RetroArch · gambatte · 32 KB · perf 327 431
+Failed to write while dumping service activity: Broken pipe
+    mResumedActivity: ActivityRecord{b0a10 u0 com.retroarch/.browser.retroactivity.RetroActivityFuture t279}
+c7a2733f.cfg
+# generado por GUAMP//DECK para guamp-test.gb
+config_save_on_exit = "false"
+savestate_auto_save = "true"
+savestate_auto_load = "true"
+fps_show = "true"
+video_smooth = "false"
+video_scale_integer = "false"
+audio_latency = "64"
+-- cerrar RetroArch con Atras y buscar el estado automatico
+-- v rc4 (perfil en /sdcard/GUAMP/profiles): FPS en pantalla 60.15 con fps_show del perfil (evidence/104)
+Failed to write while dumping service activity: Broken pipe
+    mResumedActivity: ActivityRecord{635c278 u0 com.retroarch/.browser.retroactivity.RetroActivityFuture t281}
+Failed to write while dumping service activity: Broken pipe
+    mResumedActivity: ActivityRecord{635c278 u0 com.retroarch/.browser.retroactivity.RetroActivityFuture t281}
+-- autostate (guardado/carga automática de estado): configurado en el perfil (savestate_auto_save/load=true) pero NO verificado: RetroArch no se cierra con Atrás y no se obtuvo un archivo de estado; requiere salir desde el menú de RetroArch (manual pendiente). El perfil no se aplicaba cuando estaba en Android/data/app.guamp.deck (Android 11 impide a RetroArch leer datos de otra app): movido a /sdcard/GUAMP/profiles y verificado con fps_show.

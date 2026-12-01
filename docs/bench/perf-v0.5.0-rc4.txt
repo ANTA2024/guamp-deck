@@ -1,0 +1,13 @@
+# perf v0.5.0-rc4 2026-11-27T01:43:07 n=8
+version GUAMP: versionName=0.5.0-rc4
+antes: bat=311/10C nivel=100 AC/USB=cargando cpu={'cpu-1-0-usr': 42.3, 'cpu-1-2-usr': 43.2, 'gpu-usr': 37.3} cpu4_freq=2016000kHz
+
+## FRIO  (intercalado, tras 1 ronda descartada)
+GUAMP     n=8 mediana=256 ms IQR=[251,262] min=243 max=264 datos=[262, 262, 264, 255, 243, 248, 251, 257]
+Motorola  n=8 mediana=76 ms IQR=[75,82] min=73 max=82 datos=[76, 75, 82, 78, 75, 82, 76, 73]
+despues: bat=313/10C nivel=100 AC/USB=cargando cpu={'cpu-1-0-usr': 46.0, 'cpu-1-2-usr': 46.4, 'gpu-usr': 40.4} cpu4_freq=2016000kHz
+
+## CALIENTE  (intercalado, tras 1 ronda descartada)
+GUAMP     n=8 mediana=83 ms IQR=[75,87] min=69 max=87 datos=[75, 85, 87, 72, 87, 81, 69, 85]
+Motorola  SIN DATOS (am start -W no devolvio TotalTime)
+despues: bat=313/10C nivel=100 AC/USB=cargando cpu={'cpu-1-0-usr': 37.6, 'cpu-1-2-usr': 37.0, 'gpu-usr': 37.6} cpu4_freq=2016000kHz

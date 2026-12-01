@@ -1,0 +1,39 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GIDS · Diagnóstico</title>
+<link rel="stylesheet" href="gids.css"><script src="icons.js"></script>
+<style>
+.top{padding:var(--s2) var(--s4);border-bottom:2px solid var(--tx);display:flex;align-items:center;gap:var(--s3)}
+.sum{padding:var(--s4)}
+.big{display:flex;align-items:baseline;gap:var(--s3)}.big .display{font-size:64px}
+.v4{display:grid;grid-template-columns:1fr 1fr;margin-top:var(--s4);border-top:2px solid var(--tx)}
+.v{padding:var(--s3) var(--s4) var(--s3) 0;border-bottom:1px solid var(--rule)}
+.v:nth-child(even){padding-left:var(--s4);border-left:1px solid var(--rule)}
+.v .num{font-size:34px;line-height:1}.v .label{display:flex;align-items:center;gap:6px;margin-bottom:6px}
+.v .meter{margin-top:8px}
+.sec{border-top:2px solid var(--tx);margin-top:var(--s4)}
+.sec .row{border-bottom:1px solid var(--rule)}
+.det{padding:var(--s2) var(--s4) var(--s3) calc(var(--s4) + 28px + var(--s4));font:500 16px/1.5 var(--f-body);color:var(--dim)}
+.det b{color:var(--tx);font-family:var(--f-num)}
+</style></head><body>
+<div class="ph">
+  <div class="status"><span>GUAMP//DECK</span><span>78 %</span></div>
+  <div class="top"><svg class="i"><use href="#i-atras"/></svg><div class="title">Diagnóstico</div></div>
+  <div class="sum">
+    <div class="label">Estado general</div>
+    <div class="big"><div class="display sig">BIEN</div><div class="dim">4 de 4 sin avisos<br>Revisado hace 1 min</div></div>
+    <div class="v4">
+      <div class="v"><div class="label"><svg class="i"><use href="#i-bat"/></svg>Batería</div><div class="num">78 %</div><div class="meter"><i style="width:78%"></i></div></div>
+      <div class="v"><div class="label"><svg class="i"><use href="#i-temp"/></svg>Temperatura</div><div class="num">34 °C</div><div class="meter"><i style="width:30%"></i></div></div>
+      <div class="v"><div class="label"><svg class="i"><use href="#i-ram"/></svg>Memoria</div><div class="num">2,9 GB</div><div class="meter"><i style="width:48%"></i></div></div>
+      <div class="v"><div class="label"><svg class="i"><use href="#i-disco"/></svg>Espacio</div><div class="num">40 GB</div><div class="meter"><i style="width:15%"></i></div></div>
+    </div>
+  </div>
+  <div class="sec">
+    <div class="row focus"><svg class="i"><use href="#i-disco"/></svg><div class="grow">Almacenamiento</div><div class="end">40 GB libres</div><svg class="i"><use href="#i-abajo"/></svg></div>
+    <div class="det">Modelos de IA <b>1,5 GB</b><br>Termux y Nodo Base <b>1,2 GB</b><br>Libros y juegos <b>0,5 GB</b><br>Enciclopedias <b>0,1 GB</b></div>
+    <div class="row"><svg class="i"><use href="#i-ram"/></svg><div class="grow">Memoria y carga</div><div class="end">normal</div><svg class="i"><use href="#i-derecha"/></svg></div>
+    <div class="row"><svg class="i"><use href="#i-bat"/></svg><div class="grow">Batería y carga</div><div class="end">cargando</div><svg class="i"><use href="#i-derecha"/></svg></div>
+    <div class="row"><svg class="i"><use href="#i-tools"/></svg><div class="grow">Sensores y mando</div><div class="end">12 activos</div><svg class="i"><use href="#i-derecha"/></svg></div>
+    <div class="row"><svg class="i"><use href="#i-sistema"/></svg><div class="grow">Prueba de hardware</div><div class="end">sin correr</div><svg class="i"><use href="#i-derecha"/></svg></div>
+  </div>
+  <div class="nav"><div><svg class="i"><use href="#i-inicio"/></svg>Inicio</div><div class="on"><svg class="i"><use href="#i-tools"/></svg>Tools</div><div><svg class="i"><use href="#i-sistema"/></svg>Sistema</div></div>
+</div></body></html>

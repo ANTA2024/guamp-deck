@@ -1,0 +1,48 @@
+== 01:07:50 prueba Intelligence
+tap Lab, Termux · SSH · Linux 191 1239
+tap GUAMP Intelligence. Chat de IA 100 % loc 360 424
+tap CARGAR 114 418
+ESTADO   LISTO · RAM 553 MB · ctx 2048 | VELOC.   cargado en 2.299 s | BATERÍA  30.7 °C (límite 42) || cargado en 2.299 s
+tap ENVIAR 156 1006
+durante: ESTADO   LISTO · RAM 559 MB · ctx 2048 | VELOC.   gen 17.1 t/s · prompt 31.8 t/s · 28 tok · 1er token 1965 ms | BATERÍA  30.8 °C (límite 42) || gen 17.1 t/s · prompt 31.8 t/s · 28 tok · 1er token 1965 ms
+ESTADO   LISTO · RAM 559 MB · ctx 2048 | VELOC.   gen 17.1 t/s · prompt 31.8 t/s · 28 tok · 1er token 1965 ms | BATERÍA  31.0 °C (límite 42) || gen 17.1 t/s · prompt 31.8 t/s · 28 tok · 1er token 1965 ms
+proceso motor:  21267 u0_a312      572588 libllama_server.so -m /storage/emulated/0/Android/data/app.guam
+== cancelar / descargar 01:09:02
+tras cargar: ESTADO   LISTO · RAM 553 MB · ctx 2048 | VELOC.   cargado en 2.279 s | BATERÍA  30.8 °C (límite 42)
+generando: sin-estado
+NO ENCONTRADO: detener
+tras DETENER: sin-estado
+NO ENCONTRADO: descargar
+tras DESCARGAR: sin-estado
+procesos motor: 1
+memoria libre: MemAvailable:    1798952 kB
+== cancelar (2o intento, boton por texto exacto) 01:10:54
+pick 292 1242
+pick 32 1025
+generando: ['MODELO   qwen2.5-0.5b-instruct-q4_k_m · 468 MB&#10;ESTADO   LISTO · RAM 562 MB · ctx 2048&#10;VELOC.   gen 17.1 t/s · prompt 29.9 t/s · 8 tok · 1er token 532 ms&#10;BATERÍA  31.1 °C (límite 42)', 'DESCARGAR', 'ENVIAR']
+NO
+tras DETENER: ['MODELO   qwen2.5-0.5b-instruct-q4_k_m · 468 MB&#10;ESTADO   LISTO · RAM 562 MB · ctx 2048&#10;VELOC.   gen 17.1 t/s · prompt 29.9 t/s · 8 tok · 1er token 532 ms&#10;BATERÍA  31.2 °C (límite 42)', 'DESCARGAR', 'ENVIAR']
+pick 36 404
+tras DESCARGAR: ['MODELO   qwen2.5-0.5b-instruct-q4_k_m · 468 MB&#10;ESTADO   APAGADO · ctx 2048&#10;VELOC.   descargado (manual)&#10;BATERÍA  31.0 °C (límite 42)', 'CARGAR', 'ENVIAR']
+procesos motor: 0
+MemAvailable: MemAvailable:    2044796 kB
+== cancelar (3er intento: prompt largo, MAX 512) 01:11:39
+pick 36 376
+pick 364 376
+pick 292 997
+pick 32 997
+generando: ['LISTO'] ['ENVIAR']
+NO
+tras DETENER: ['LISTO'] ['ENVIAR']
+pick 36 376
+tras DESCARGAR: ['APAGADO'] ['ENVIAR']
+procesos motor: 0
+== 01:22:20 prueba Intelligence
+tap Lab, Termux · SSH · Linux 191 1239
+tap GUAMP Intelligence. Chat de IA 100 % loc 360 424
+tap CARGAR 114 418
+ESTADO   LISTO · RAM 553 MB · ctx 2048 | VELOC.   cargado en 2.297 s | BATERÍA  30.7 °C (límite 42) || cargado en 2.297 s
+tap ENVIAR 156 1006
+durante: ESTADO   LISTO · RAM 557 MB · ctx 2048 | VELOC.   gen 17.1 t/s · prompt 31.4 t/s · 38 tok · 1er token 1097 ms | BATERÍA  30.6 °C (límite 42) || gen 17.1 t/s · prompt 31.4 t/s · 38 tok · 1er token 1097 ms
+ESTADO   LISTO · RAM 557 MB · ctx 2048 | VELOC.   gen 17.1 t/s · prompt 31.4 t/s · 38 tok · 1er token 1097 ms | BATERÍA  30.6 °C (límite 42) || gen 17.1 t/s · prompt 31.4 t/s · 38 tok · 1er token 1097 ms
+proceso motor:  25425 u0_a312      570992 libllama_server.so -m /storage/emulated/0/Android/data/app.guam

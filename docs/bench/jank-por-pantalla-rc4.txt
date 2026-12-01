@@ -1,0 +1,11 @@
+== jank por pantalla rc4 01:45:24 (14x2 swipes cada una)
+HOME: Total frames rendered: 0 Janky frames: 0 (0.00%) 90th percentile: 4950ms 99th percentile: 4950ms 
+LEER: Total frames rendered: 1630 Janky frames: 6 (0.37%) 90th percentile: 10ms 99th percentile: 13ms 
+APPS: Total frames rendered: 1592 Janky frames: 7 (0.44%) 90th percentile: 12ms 99th percentile: 15ms 
+== jank al ENTRAR en cada modulo (reset, abrir, 2 s, leer) 01:47:20
+LEER: Total frames rendered: 3 Janky frames: 1 (33.33%) 
+JUGAR: Total frames rendered: 3 Janky frames: 1 (33.33%) 
+EXPLORAR: Total frames rendered: 3 Janky frames: 1 (33.33%) 
+MEDIA: Total frames rendered: 3 Janky frames: 1 (33.33%) 
+LAB: Total frames rendered: 2 Janky frames: 1 (50.00%) 
+TOOLS: Total frames rendered: 2 Janky frames: 1 (50.00%) 

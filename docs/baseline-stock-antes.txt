@@ -1,0 +1,129 @@
+# GUAMP baseline [stock-antes] 2026-11-26T23:00:27-03:00
+## device
+moto g(9) play
+11
+2022-09-01
+## cpu
+cpu0 online=1 gov=schedutil cur=1804800 min=300000 max=1804800
+cpu1 online=1 gov=schedutil cur=1804800 min=300000 max=1804800
+cpu2 online=1 gov=schedutil cur=1804800 min=300000 max=1804800
+cpu3 online=1 gov=schedutil cur=1612800 min=300000 max=1804800
+cpu4 online=1 gov=schedutil cur=1056000 min=300000 max=2016000
+cpu5 online=1 gov=schedutil cur=1056000 min=300000 max=2016000
+cpu6 online=1 gov=schedutil cur=1056000 min=300000 max=2016000
+cpu7 online=1 gov=schedutil cur=1056000 min=300000 max=2016000
+300000 614400 864000 1017600 1305600 1420800 1612800 1804800 
+300000 652800 902400 1056000 1401600 1536000 1612800 1804800 2016000 
+conservative ondemand userspace powersave performance schedutil 
+## gpu
+Adreno610v1
+950000000 900000000 820000000 745000000 600000000 465000000 320000000
+320000000
+msm-adreno-tz
+GLES: Qualcomm, Adreno (TM) 610, OpenGL ES 3.2 V@0502.0 (GIT@704ecd9a2b, Ib3f3e69395, 1609240670) (Date:12/29/20)
+  refresh-rate              : 60.000002 fps
+adreno
+196610
+## memoria
+MemTotal:        3814708 kB
+MemFree:           79840 kB
+MemAvailable:    2247536 kB
+Cached:          2283760 kB
+SwapCached:        35080 kB
+SwapTotal:       2670288 kB
+SwapFree:        1991900 kB
+Dirty:               244 kB
+Filename				Type		Size	Used	Priority
+/dev/block/zram0                        partition	2670288	678384	-2
+2734379008
+[lzo] 
+100
+some avg10=0.00 avg60=0.04 avg300=0.04 total=26798892
+full avg10=0.00 avg60=0.00 avg300=0.00 total=2088080
+Total RAM: 3,814,708K (status normal)
+ Free RAM: 2,292,195K (  501,907K cached pss + 1,668,776K cached kernel +   121,512K free)
+ Used RAM: 2,026,713K (1,481,145K used pss +   545,568K kernel)
+ Lost RAM:   -23,961K
+     ZRAM:   177,772K physical used for   645,904K in swap (2,670,288K total swap)
+## almacenamiento
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/block/mmcblk0p77  47G  4.5G   42G  10% /data/user/0
+/dev/fuse              47G  4.5G   42G  10% /storage/emulated
+mq-deadline kyber [bfq] none
+512
+## termico
+pmi632-tz 37000
+pmi632-ibat-lvl0 -273
+pm6125-tz 37000
+mapss-usr 38600
+cdsp-hvx-usr 35500
+wlan-usr 33600
+camera-usr 34500
+video-usr 34500
+mdm-1-usr 34200
+cpu-1-0-usr 35500
+cpu-1-1-usr 34800
+cpu-1-2-usr 34500
+pmi632-ibat-lvl1 -468
+cpu-1-3-usr 35100
+cpuss-0-usr 34500
+cpuss-1-usr 34500
+cpuss-2-usr 36400
+mdm-0-usr 33900
+display-usr 35500
+gpu-usr 34500
+emmc-ufs-therm-usr 31101
+gpu-step 34200
+hepta-cpu-max-step 36700
+pmi632-vbat-lvl0 4235
+cpuss-0-step 34200
+cpuss-1-step 33900
+cpuss-2-step 36400
+cpu-1-0-step 34500
+cpu-1-1-step 33900
+cpu-1-2-step 33600
+cpu-1-3-step 34500
+cdsp-hvx-step 34200
+mdm-0-step 33600
+mdm-1-step 33900
+pmi632-vbat-lvl1 4235
+mapss-lowf 34800
+mapss-lowc 35100
+camera-lowf 33600
+camera-lowc 33600
+camera_therm 30484
+## bateria
+  Max charging current: 700000
+  Max charging voltage: 5000000
+  Charge counter: 3922620
+  status: 2
+  health: 2
+  level: 82
+  temperature: 290
+## procesos (top por RSS)
+  1952 443876 system_server
+  5708 303976 com.google.android.gms
+  5851 218480 com.google.android.apps.maps
+  5521 205016 com.google.android.apps.messaging
+ 10634 197728 com.android.settings
+  5857 165712 com.google.android.apps.nbu.files
+  5882 141528 com.google.android.apps.photos
+  2635 141420 com.android.systemui
+  4518 131412 com.google.android.gm
+  5910 129592 com.google.android.apps.subscriptions.red
+  3136 127912 com.motorola.launcher3
+  4800 123332 com.google.android.tts
+  6104 123264 com.google.android.dialer
+  3411 122456 com.motorola.motodisplay
+ 11082 115096 com.google.android.inputmethod.latin
+## servicios 3ros / paquetes habilitados
+318
+## procesos vivos
+676
+## I/O secuencial /data (256MB, dd)
+268435456 bytes (256 M) copied, 1.486599 s, 172 M/s
+268435456 bytes (256 M) copied, 1.073907 s, 238 M/s
+## tiempos de apertura en frio (am start -W, 3 muestras, ms TotalTime)
+com.android.settings/.Settings TotalTime:1022
+com.termux/.app.TermuxActivity TotalTime:359
+com.android.settings/.Settings TotalTime:637

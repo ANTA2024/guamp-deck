@@ -1,0 +1,32 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GIDS · Intelligence</title>
+<link rel="stylesheet" href="gids.css"><script src="icons.js"></script>
+<style>
+.top{padding:var(--s2) var(--s4);border-bottom:2px solid var(--tx);display:flex;align-items:center;gap:var(--s3)}
+.top .grow{flex:1}.top .title{font-size:24px}
+.ctx{margin:var(--s3) var(--s4) 0;padding-left:var(--s3);border-left:4px solid var(--sig)}
+.ctx .label{color:var(--sig)}
+.chat{padding:var(--s3) var(--s4);display:flex;flex-direction:column;gap:var(--s4);height:560px;overflow:hidden}
+.u{align-self:flex-end;max-width:86%;border:2px solid var(--tx);padding:var(--s2) var(--s3)}
+.a{border-left:4px solid var(--line);padding-left:var(--s3)}
+.a .label{margin-bottom:2px}
+.act{display:flex;gap:var(--s2);margin-top:var(--s2);flex-wrap:wrap}
+.act .chip{min-height:48px}
+.bar{position:absolute;left:0;right:0;bottom:0;border-top:2px solid var(--tx);background:var(--bg);padding:var(--s2) var(--s4) var(--s3)}
+.in{display:flex;gap:var(--s2)}.in .f{flex:1;min-height:48px;border:2px solid var(--line);padding:11px var(--s3);color:var(--dim)}
+.meta{display:flex;justify-content:space-between;font:600 14px var(--f-body);color:var(--dim);margin-top:6px}
+</style></head><body>
+<div class="ph">
+  <div class="status"><span>GUAMP//DECK</span><span>78 %</span></div>
+  <div class="top"><svg class="i"><use href="#i-atras"/></svg><div class="grow"><div class="title">Intelligence</div><div class="label">Local · 17 t/s</div></div><svg class="i"><use href="#i-sistema"/></svg></div>
+  <div class="ctx"><div class="label">Texto de Don Quijote · cap. 8</div><div class="dim">«…en esto descubrieron treinta o cuarenta molinos de viento…»</div></div>
+  <div class="chat">
+    <div class="u">Explícame este pasaje en pocas palabras.</div>
+    <div class="a"><div class="label">Respuesta</div>Don Quijote confunde los molinos con gigantes. Sancho ve la realidad; el caballero, lo que su fantasía necesita. Es el choque central de la novela: el idealismo frente al sentido común.
+      <div class="act"><span class="chip"><svg class="i"><use href="#i-copiar"/></svg>Copiar</span><span class="chip"><svg class="i"><use href="#i-nota"/></svg>A notas</span></div></div>
+    <div class="u">Hazme tres preguntas de repaso.</div>
+    <div class="a"><div class="label">Respuesta</div>1. ¿Qué ve Sancho en lugar de gigantes?<br>2. ¿Por qué ataca Don Quijote?<br>3. ¿Qué consecuencia tiene el golpe?
+      <div class="act"><span class="chip"><svg class="i"><use href="#i-copiar"/></svg>Copiar</span><span class="chip"><svg class="i"><use href="#i-nota"/></svg>A notas</span><span class="chip on"><svg class="i"><use href="#i-parar"/></svg>Detener</span></div></div>
+  </div>
+  <div class="bar"><div class="in"><div class="f">Escribe tu pregunta…</div><div class="btn pri"><svg class="i"><use href="#i-enviar"/></svg></div></div>
+    <div class="meta"><span>Modelo 0,5 B · 560 MB</span><span>Contexto 1.240 / 4.096</span></div></div>
+</div></body></html>

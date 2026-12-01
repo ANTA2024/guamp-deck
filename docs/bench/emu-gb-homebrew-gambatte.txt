@@ -1,0 +1,18 @@
+# emubench gb-homebrew-gambatte  paquete=com.retroarch  capa=com.retroarch/com.retroarch.browser.retroactivity.RetroActivityFuture#0  duracion=45s  2026-11-26T23:39:13
+t=  3.7s fps=59.86 peor_intervalo_ms=17.2 cpu%=37.9 pss_mb=56.9 temps={'pm6125-tz': 37.0, 'cpu-1-0-usr': 34.8, 'cpu-1-2-usr': 33.9, 'gpu-usr': 34.8, 'bateria': 30.0}
+t= 10.1s fps=59.85 peor_intervalo_ms=17.2 cpu%=42.8 pss_mb=58.7 temps={'pm6125-tz': 37.0, 'cpu-1-0-usr': 34.8, 'cpu-1-2-usr': 33.9, 'gpu-usr': 34.8, 'bateria': 30.0}
+t= 16.8s fps=59.84 peor_intervalo_ms=17.3 cpu%=42.8 pss_mb=58.8 temps={'pm6125-tz': 37.0, 'cpu-1-0-usr': 34.8, 'cpu-1-2-usr': 34.2, 'gpu-usr': 34.8, 'bateria': 30.0}
+t= 23.3s fps=59.84 peor_intervalo_ms=17.3 cpu%=21.4 pss_mb=58.8 temps={'pm6125-tz': 37.0, 'cpu-1-0-usr': 35.1, 'cpu-1-2-usr': 34.2, 'gpu-usr': 35.1, 'bateria': 30.1}
+t= 29.7s fps=59.85 peor_intervalo_ms=17.3 cpu%=42.8 pss_mb=58.8 temps={'pm6125-tz': 37.0, 'cpu-1-0-usr': 35.1, 'cpu-1-2-usr': 34.2, 'gpu-usr': 34.8, 'bateria': 30.1}
+t= 36.4s fps=59.84 peor_intervalo_ms=17.3 cpu%=46.4 pss_mb=58.9 temps={'pm6125-tz': 37.0, 'cpu-1-0-usr': 34.8, 'cpu-1-2-usr': 34.2, 'gpu-usr': 34.8, 'bateria': 30.1}
+t= 43.1s fps=59.86 peor_intervalo_ms=17.2 cpu%=42.8 pss_mb=58.9 temps={'pm6125-tz': 37.0, 'cpu-1-0-usr': 35.1, 'cpu-1-2-usr': 34.2, 'gpu-usr': 34.8, 'bateria': 30.0}
+== RESUMEN
+FPS presentacion: mediana=59.85 min=59.84 max=59.86
+Peor intervalo (ms): mediana=17.27 min=17.18 max=17.34
+CPU% proceso: mediana=42.80 min=21.40 max=46.40
+PSS MB: mediana=58.81 min=56.91 max=58.89
+Temp pm6125-tz: inicio=37.0 fin=37.0 max=37.0
+Temp cpu-1-0-usr: inicio=34.8 fin=35.1 max=35.1
+Temp cpu-1-2-usr: inicio=33.9 fin=34.2 max=34.2
+Temp gpu-usr: inicio=34.8 fin=34.8 max=35.1
+Temp bateria: inicio=30.0 fin=30.0 max=30.1

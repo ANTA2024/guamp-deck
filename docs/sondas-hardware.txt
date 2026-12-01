@@ -1,0 +1,94 @@
+# sondas de hardware 2026-11-26T23:50:53-03:00
+## features
+feature:android.hardware.bluetooth
+feature:android.hardware.bluetooth_le
+feature:android.hardware.camera.autofocus
+feature:android.hardware.camera.flash
+feature:android.hardware.camera.front
+feature:android.hardware.camera.level.full
+feature:android.hardware.fingerprint
+feature:android.hardware.location
+feature:android.hardware.location.gps
+feature:android.hardware.location.network
+feature:android.hardware.opengles.aep
+feature:android.hardware.sensor.accelerometer
+feature:android.hardware.sensor.gyroscope
+feature:android.hardware.sensor.light
+feature:android.hardware.sensor.proximity
+feature:android.hardware.sensor.stepcounter
+feature:android.hardware.telephony
+feature:android.hardware.telephony.cdma
+feature:android.hardware.telephony.gsm
+feature:android.hardware.telephony.ims
+feature:android.hardware.usb.accessory
+feature:android.hardware.usb.host
+feature:android.hardware.vulkan.compute
+feature:android.hardware.vulkan.level=1
+feature:android.hardware.vulkan.version=4198400
+feature:android.hardware.wifi
+feature:android.hardware.wifi.direct
+feature:android.hardware.wifi.passpoint
+feature:android.software.vulkan.deqp.level=132383489
+## cpu
+Features	: fp asimd evtstrm aes pmull sha1 sha2 crc32 cpuid
+8
+bengal
+adreno
+adreno
+## libs vendor relevantes
+egl
+libEGL_adreno.so
+libOpenCL.so
+libadsprpc.so
+libcdsp_default_listener.so
+libcdsprpc.so
+libgsl.so
+libhexagon_nn_stub.so
+libllvm-glnext.so
+libsysmon_cdsp_skel.so
+gralloc.bengal.so
+gralloc.default.so
+vendor.qti.hardware.qteeconnector@1.0-impl.so
+vulkan.adreno.so
+## codecs de hardware (MediaCodec)
+Can't find service: media.codec
+## camaras
+Number of camera devices: 5
+    Device 0 maps to "0"
+    Device 1 maps to "1"
+    Device 2 maps to "3"
+    Facing: Back
+    Facing: Front
+## USB / OTG
+4e00000.dwc3
+
+adb
+## wifi/bt
+Failed to write while dumping service wifi: Broken pipe
+Wi-Fi is disabled
+2026-11-22T21:48:48.785 - Networks filtered out due to low signal strength: Jorge:14:ca:56:34:c5:8d(5GHz)-86 / 
+2026-11-22T21:49:33.882 - Networks filtered out due to low signal strength: Jorge:14:ca:56:34:c5:8d(5GHz)-87 / DFIBRA_5CBE5060:5c:7b:5c:be:50:64(2.4GHz)-83 / 
+
+## vulkan nivel
+{
+   "deviceGroups" : [
+      {
+         "devices" : [ 0 ],
+         "subsetAllocation" : 0
+      }
+   ],
+   "devices" : [
+      {
+         "16bitStorageFeatures" : {
+            "storageBuffer16BitAccess" : 0,
+            "storageInputOutput16" : 0,
+            "storagePushConstant16" : 0,
+            "uniformAndStorageBuffer16BitAccess" : 0
+         },
+         "VK_KHR_driver_properties" : {
+            "driverPropertiesKHR" : {
+               "conformanceVersion" : {
+                  "major" : 1,
+                  "minor" : 2,
+                  "patch" : 1,
+                  "subminor" : 0

@@ -1,0 +1,7 @@
+== cancelacion a nivel de motor empaquetado 01:28:41 (generacion forzada larga: ignore_eos, 400 tokens)
+primer token a los 1.43 s
+recibidos 20 fragmentos -> CANCELO (el cliente cierra la conexion)
+CPU del motor 1 s tras cancelar: 0.0 % CPU
+CPU del motor 4 s tras cancelar: 0.0 % CPU
+slots: [{"id": 0, "n_ctx": 1024, "speculative": false, "is_processing": false, "id_task": 0, "n_prompt_tokens": 66, "n_prompt_tokens_processed": 0, "n_prompt_tokens_cache": 0, "params": {"seed": 4294967295, "temperature": 0.0, "dynatemp_range": 0.0, "dynatemp_exponent": 1.0, "top_k": 40, "top_p": 0.9499999
+motor estable; nueva respuesta: 'Hola! ¿Cómo puedo ayudarte hoy?' tokens: 10

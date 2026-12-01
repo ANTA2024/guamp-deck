@@ -1,0 +1,53 @@
+== Epub · PDF · cómics / childrens-literature (esperado org.koreader) 00:36:01
+tap Leer, EPUB · PDF · cómics 191 595
+NO ENCONTRADO: childrens-literature
+tras abrir:     mResumedActivity: ActivityRecord{c3d7a5e u0 app.guamp.deck/.MainActivity t166}
+tarjeta: ['REABRIR  ▸  EXPLORAR · guamp-test-water']
+tap REABRIR  ▸  EXPLORAR · guamp-test-water 360 373
+tras tarjeta:     mResumedActivity: ActivityRecord{9a3c4a6 u0 org.kiwix.kiwixmobile.standalone/org.kiwix.kiwixmobile.main.KiwixMainActivity t165}
+== EPUB · PDF · cómics / Children's Literature (esperado org.koreader) 00:37:07
+tap Leer, EPUB · PDF · cómics 191 595
+tap Children's Literature, Charles Madison C 360 594
+tras abrir:     mResumedActivity: ActivityRecord{bb5d2d6 u0 org.koreader.launcher.fdroid/org.koreader.launcher.MainActivity t58}
+tarjeta: ["CONTINUAR  ▸  LEER · Children's Literature"]
+tap CONTINUAR  ▸  LEER · Children's Literatu 360 373
+tras tarjeta:     mResumedActivity: ActivityRecord{bb5d2d6 u0 org.koreader.launcher.fdroid/org.koreader.launcher.MainActivity t58}
+== Retro · PSP / GB · RetroArch (esperado com.retroarch) 00:38:24
+tap Jugar, Retro · PSP · mando 528 595
+tap GB · RetroArch · gambatte · 32 KB 327 431
+tras abrir:     mResumedActivity: ActivityRecord{d38f375 u0 com.retroarch/.browser.retroactivity.RetroActivityFuture t167}
+tarjeta: ['REABRIR  ▸  JUGAR · guamp-test']
+tap REABRIR  ▸  JUGAR · guamp-test 360 373
+tras tarjeta:     mResumedActivity: ActivityRecord{4236f90 u0 com.retroarch/.browser.retroactivity.RetroActivityFuture t168}
+== Música · vídeo / Big Buck Bunny (esperado org.videolan.vlc) 00:39:16
+tap Media, Música · vídeo · LAN 528 917
+640×36 360 583
+tras abrir:     mResumedActivity: ActivityRecord{cbfc884 u0 org.videolan.vlc/.gui.video.VideoPlayerActivity t169}
+tarjeta: ['REABRIR  ▸  MEDIA · bbb360']
+tap REABRIR  ▸  MEDIA · bbb360 360 373
+tras tarjeta:     mResumedActivity: ActivityRecord{a824b71 u0 android/com.android.internal.app.ResolverActivity t170}
+== Música · vídeo / Big Buck Bunny (esperado org.videolan.vlc) 00:40:06
+tap Media, Música · vídeo · LAN 528 917
+640×36 360 583
+tras abrir:     mResumedActivity: ActivityRecord{1d57fec u0 org.videolan.vlc/.gui.video.VideoPlayerActivity t172}
+tarjeta: ['REABRIR  ▸  MEDIA · bbb360']
+tap REABRIR  ▸  MEDIA · bbb360 360 373
+tras tarjeta:     mResumedActivity: ActivityRecord{c7079d7 u0 org.videolan.vlc/.gui.video.VideoPlayerActivity t173}
+== contenido movido / app desinstalada (simulada) 00:40:48
+== Retro · PSP / GB · RetroArch (esperado com.retroarch) 00:40:48
+tap Jugar, Retro · PSP · mando 528 595
+tap GB · RetroArch · gambatte · 32 KB 327 431
+tras abrir:     mResumedActivity: ActivityRecord{ffc6d70 u0 com.retroarch/.browser.retroactivity.RetroActivityFuture t174}
+tarjeta: ['REABRIR  ▸  JUGAR · guamp-test']
+tap REABRIR  ▸  JUGAR · guamp-test 360 373
+tras tarjeta:     mResumedActivity: ActivityRecord{7a2477b u0 com.retroarch/.browser.retroactivity.RetroActivityFuture t175}
+juego movido:
+tarjetas: []
+juego restaurado:
+tarjetas: ['REABRIR  ▸  JUGAR · guamp-test']
+Package com.retroarch new state: disabled-user
+RetroArch deshabilitado (simula desinstalado):
+tap REABRIR  ▸  JUGAR · guamp-test 360 373
+Failed to write while dumping service activity: Broken pipe
+    mResumedActivity: ActivityRecord{f73b8ca u0 app.guamp.deck/.MainActivity t171}
+Package com.retroarch new state: enabled

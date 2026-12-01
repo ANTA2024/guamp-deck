@@ -1,0 +1,79 @@
+{
+ "tareas": {
+  "comprension": {
+   "ok": true,
+   "ttft_s": 1.96,
+   "gen_tps": 17.3,
+   "prompt_tps": 32.4,
+   "tokens": 8,
+   "respuesta": "En la mesa de la cocina."
+  },
+  "resumen": {
+   "ok": true,
+   "ttft_s": 2.57,
+   "gen_tps": 17.1,
+   "prompt_tps": 32.1,
+   "tokens": 71,
+   "respuesta": "La fotosíntesis es el proceso por el cual las plantas, algas y algunas bacterias convierten la luz solar, el agua y el dióxido de carbono en glucosa y oxígeno. Este proceso se realiza en los cloroplastos y es la base de casi todas las cadenas alimentarias."
+  },
+  "instrucciones": {
+   "ok": true,
+   "ttft_s": 1.01,
+   "gen_tps": 17.3,
+   "prompt_tps": 31.4,
+   "tokens": 6,
+   "respuesta": "A, B, C"
+  },
+  "extraccion": {
+   "ok": true,
+   "ttft_s": 1.78,
+   "gen_tps": 17.2,
+   "prompt_tps": 32.0,
+   "tokens": 36,
+   "respuesta": "```json\n{\n  \"nombre\": \"Pedro Gómez\",\n  \"ciudad\": \"Valencia\",\n  \"profesion\": \"ingeniero\"\n}\n```"
+  },
+  "correccion": {
+   "ok": false,
+   "ttft_s": 1.44,
+   "gen_tps": 17.3,
+   "prompt_tps": 31.9,
+   "tokens": 45,
+   "respuesta": "Here's the corrected version of the sentence:\n\n\"Y el viernes fuimos a la playa y nos hicimos muy buen dia, ¿verdad?\"\n\nThis version maintains the original meaning while correcting the spelling errors."
+  },
+  "traduccion": {
+   "ok": true,
+   "ttft_s": 0.84,
+   "gen_tps": 17.4,
+   "prompt_tps": 31.0,
+   "tokens": 16,
+   "respuesta": "«Tomorrow we will go to the market to buy bread and fruit.»"
+  },
+  "factual": {
+   "ok": true,
+   "ttft_s": 1.04,
+   "gen_tps": 17.4,
+   "prompt_tps": 31.6,
+   "tokens": 22,
+   "respuesta": "La capital de Francia es París. Un año bisiesto tiene 366 días."
+  },
+  "razonamiento": {
+   "ok": false,
+   "ttft_s": 1.29,
+   "gen_tps": 17.2,
+   "prompt_tps": 31.8,
+   "tokens": 2,
+   "respuesta": "3"
+  }
+ },
+ "modelo": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+ "memavail_inicio_MB": 2050,
+ "bat_inicio_C": 30.3,
+ "ctx": 2048,
+ "carga_s": 3.4,
+ "rss_pico_MB": 568,
+ "bat_fin_C": 31.3,
+ "memavail_fin_MB": 1849,
+ "estable_tras_pruebas": true,
+ "aciertos": "6/8",
+ "segundos_lote": 28
+}

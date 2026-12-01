@@ -1,0 +1,56 @@
+# pruebas v0.4.0 2026-11-26T23:42:19-03:00
+== Continuar reanuda el juego
+Traceback (most recent call last):
+  File "<repo>\tools\tap.py", line 14, in <module>
+    main()
+    ~~~~^^
+  File "<repo>\tools\tap.py", line 12, in main
+    subprocess.run(["adb","shell","input","tap",str((l+r)//2),str((t+b)//2)]); print("tap",n.get("text") or n.get("content-desc"),(l+r)//2,(t+b)//2); return
+                                                                               ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u25b8' in position 11: character maps to <undefined>
+    mResumedActivity: ActivityRecord{21b6f0d u0 com.retroarch/.browser.retroactivity.RetroActivityFuture t68}
+Warning: Activity not started, its current task has been brought to the front
+== Temporizador persistente
+Traceback (most recent call last):
+  File "<repo>\tools\tap.py", line 14, in <module>
+    main()
+    ~~~~^^
+  File "<repo>\tools\tap.py", line 13, in main
+    print("NO ENCONTRADO:",want); sys.exit(1)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2032' in position 1: character maps to <undefined>
+alarma registrada tras matar el proceso:
+prefs:
+== Temporizador persistente (reintento con UTF-8)
+NO ENCONTRADO: 5′
+NO ENCONTRADO: iniciar
+alarma registrada tras matar el proceso:
+prefs:
+== Temporizador persistente
+tap Enfoque. Temporizador de concentración.  360 1288
+tap 5′ 97 546
+tap INICIAR 360 669
+alarma registrada tras matar el proceso:
+prefs:
+    <long name="timer_end" value="1795747748196" />
+    <long name="timer_rem" value="300000" />
+    <boolean name="timer_running" value="true" />
+    <long name="timer_total" value="300000" />
+== alarma de enfoque disparada (esperada 23:49:08)
+    <boolean name="timer_running" value="true" />
+== alarma de enfoque (tras 23:49:08)
+    <long name="timer_end" value="1795747748196" />
+    <long name="timer_rem" value="300000" />
+    <boolean name="timer_running" value="true" />
+    <long name="timer_total" value="300000" />
+== alarma de enfoque (fin forzado a +30 s, app en segundo plano)
+          android.title=SpannableString (Termina de configurar tu moto g(9) play)
+          android.title=String (Las actualizaciones de apps están listas)
+    NotificationRecord(0x0005446a: pkg=app.guamp.deck user=UserHandle{0} id=10 tag=null importance=4 key=0|app.guamp.deck|10|null|10312: Not
+    <boolean name="timer_running" value="false" />

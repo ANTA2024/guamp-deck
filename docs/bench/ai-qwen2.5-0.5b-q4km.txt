@@ -1,0 +1,52 @@
+# aibench 2026-11-27T00:13:26-03:00  modelo=qwen2.5-0.5b-instruct-q4_k_m (491 MB)  llama.cpp 1.1.0 (paquete Termux) backend=CPU
+MemAvailable:    2018104 kB
+SwapFree:        1980920 kB
+
+## config A: hilos=4 afinidad=mascara 0xF0
+antes:   cpu-1-0-usr=34.2C cpu-1-2-usr=33.3C gpu-usr=34.2C bateria=30.8C
+warn: failed to set affinity mask 0xb400007c71c74c8d : Invalid argument (22)
+warn: failed to set affinity mask 0xb400007c71c74ead : Invalid argument (22)
+| model                          |       size |     params | backend    | threads | cpu_mask   | cpu_strict |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | ---------- | ---------: | --------------: | -------------------: |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       4 | 0xF0       |          1 |           pp128 |         33.37 ± 0.02 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       4 | 0xF0       |          1 |            tg64 |         18.21 ± 0.02 |
+
+build: unknown (0)
+pico durante la prueba: VmHWM:	  686724 kB
+despues: cpu-1-0-usr=46.7C cpu-1-2-usr=46.0C gpu-usr=44.8C bateria=31.2C
+
+## config B: hilos=8 afinidad=mascara -
+antes:   cpu-1-0-usr=35.1C cpu-1-2-usr=34.5C gpu-usr=35.1C bateria=31.3C
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       8 |           pp128 |         44.24 ± 2.79 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       8 |            tg64 |         16.97 ± 0.05 |
+
+build: unknown (0)
+pico durante la prueba: VmHWM:	  686664 kB
+despues: cpu-1-0-usr=49.2C cpu-1-2-usr=48.5C gpu-usr=46.4C bateria=31.6C
+
+## config C: hilos=4 afinidad=mascara 0x0F
+antes:   cpu-1-0-usr=35.8C cpu-1-2-usr=35.5C gpu-usr=36.1C bateria=31.6C
+| model                          |       size |     params | backend    | threads | cpu_mask   | cpu_strict |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | ---------- | ---------: | --------------: | -------------------: |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       4 | 0x0F       |          1 |           pp128 |         14.34 ± 0.01 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       4 | 0x0F       |          1 |            tg64 |          9.10 ± 0.08 |
+
+build: unknown (0)
+pico durante la prueba: VmHWM:	  686428 kB
+despues: cpu-1-0-usr=40.4C cpu-1-2-usr=39.5C gpu-usr=39.8C bateria=31.9C
+
+## calidad de respuesta (temperatura 0, 3 prompts fijos, 4 hilos fijados a cpu4-7)
+--- prompt: Explain in two sentences what a Game Boy is.
+Explain in two sentences what a Game Boy is. A Game Boy is a handheld video game console that was developed by Nintendo and released in 1989. It was the first handheld console to be released in Japan and was known for its graphical capabilities and its ability to run a variety of games. It was a significant step in the evolution of handheld gaming and was a popular choice for many gamers
+
+
+--- prompt: Write a Python function that returns the n-th Fibonacci number.
+Write a Python function that returns the n-th Fibonacci number. The function should be able to handle large values of n efficiently, without using recursion. The function should also be able to handle negative values of n by returning 0. The function should be able to handle large values of n efficiently, without using recursion. The function should be able to handle negative values of n by returning 0. The function should
+
+
+--- prompt: Resume en una frase por que el cielo es azul.
+Resume en una frase por que el cielo es azul. El cielo azul es una belleza natural que nos da la oportunidad de ver el sol brillar en el cielo, que es una luz que nos hace sentir cómodo y tranquilo, y que nos hace sentir como si estuviéramos en un lugar de paz y tranquilidad. El cielo azul es una
+
+

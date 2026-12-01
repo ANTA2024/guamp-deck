@@ -1,0 +1,45 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GIDS · Leer (tema PAPEL)</title>
+<link rel="stylesheet" href="gids.css"><script src="icons.js"></script>
+<style>
+body{display:flex;gap:0}
+.paper .display{font-size:50px}
+.tabs{display:flex;gap:var(--s2);padding:0 var(--s4) var(--s3)}
+.cont{margin:0 var(--s4) var(--s4);padding:var(--s3) 0;border-top:2px solid var(--tx);border-bottom:1px solid var(--rule);display:flex;gap:var(--s4)}
+.shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4) var(--s4);padding:0 var(--s4);align-items:start}
+.bk{aspect-ratio:2/3;overflow:hidden;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;font:700 20px/1.05 var(--f-head)}
+.bk small{display:block;font:600 11px var(--f-body);letter-spacing:.08em;text-transform:uppercase;opacity:.9;margin-bottom:3px}
+.c1{background:#A63A18}.c2{background:#1D1A14}.c3{background:#566B4A}.c4{background:#D2BF8F;color:#1D1A14}.c5{background:#3F5A78}.c6{background:#7A5C2E}
+.bkw{position:relative}.bkw .p{height:4px;background:var(--rule);margin-top:6px}.bkw .p i{display:block;height:4px;background:var(--sig)}
+.rd{padding:var(--s5) var(--s5) 0}
+.rd .meta{display:flex;justify-content:space-between;font:600 15px var(--f-body);color:var(--dim);margin-bottom:var(--s5)}
+.rd h2{font:700 30px/1.1 var(--f-head);margin-bottom:var(--s4)}
+.rd p{font:400 20px/1.55 var(--f-body);margin-bottom:var(--s4);hyphens:auto}
+.rd p:first-of-type:first-letter{font:700 56px/.8 var(--f-head);float:left;padding:6px 8px 0 0;color:var(--sig)}
+.tb{position:absolute;left:0;right:0;bottom:0;border-top:2px solid var(--tx);background:var(--bg);padding:var(--s3) var(--s4);display:flex;align-items:center;gap:var(--s3)}
+.tb .meter{flex:1}
+</style></head><body>
+<div class="ph paper">
+  <div class="status"><span>Leer</span><span>78 %</span></div>
+  <div style="padding:var(--s2) var(--s4) var(--s3)"><div class="label">Biblioteca · 12 títulos</div><div class="display">Tus libros</div></div>
+  <div class="tabs"><span class="chip on">Todos</span><span class="chip">Libros</span><span class="chip">Cómics</span></div>
+  <div class="cont"><div class="bk c1" style="width:84px;aspect-ratio:2/3;flex:none;font-size:16px;padding:8px">Don Quijote</div><div style="flex:1;display:flex;flex-direction:column;justify-content:space-between"><div><div class="label sig">Continuar</div><div class="title">Capítulo 8</div><div class="dim">62 % · quedan 2 h 10 min</div></div><div class="btn pri">Abrir</div></div></div>
+  <div class="shelf">
+    <div class="bkw"><div class="bk c2"><small>Shelley</small>Frankenstein</div></div>
+    <div class="bkw"><div class="bk c3"><small>Borges</small>Ficciones</div><div class="p"><i style="width:14%"></i></div></div>
+    <div class="bkw"><div class="bk c4"><small>Darwin</small>El origen de las especies</div></div>
+    <div class="bkw"><div class="bk c5"><small>Marco Aurelio</small>Meditaciones</div><div class="p"><i style="width:100%"></i></div></div>
+    <div class="bkw"><div class="bk c6"><small>Verne</small>Veinte mil leguas</div></div>
+    <div class="bkw"><div class="bk c1"><small>Cómic · CBZ</small>Little Nemo</div></div>
+  </div>
+  <div class="nav"><div><svg class="i"><use href="#i-inicio"/></svg>Inicio</div><div class="on"><svg class="i"><use href="#i-leer"/></svg>Leer</div><div><svg class="i"><use href="#i-buscar"/></svg>Buscar</div></div>
+</div>
+<div class="ph paper" style="border-left:1px solid var(--line)">
+  <div class="status"><span>Don Quijote</span><span>78 %</span></div>
+  <div class="rd">
+    <div class="meta"><span>Capítulo 8</span><span>62 %</span></div>
+    <h2>Del buen suceso que el valeroso don Quijote tuvo en la espantable aventura de los molinos de viento</h2>
+    <p>En esto descubrieron treinta o cuarenta molinos de viento que hay en aquel campo, y así como don Quijote los vio, dijo a su escudero: la ventura va guiando nuestras cosas mejor de lo que acertáramos a desear.</p>
+    <p>Porque ves allí, amigo Sancho Panza, donde se descubren treinta o pocos más desaforados gigantes, con quien pienso hacer batalla y quitarles a todos las vidas.</p>
+  </div>
+  <div class="tb"><svg class="i"><use href="#i-atras"/></svg><div class="meter"><i style="width:62%"></i></div><svg class="i"><use href="#i-ia"/></svg><svg class="i"><use href="#i-sistema"/></svg></div>
+</div></body></html>

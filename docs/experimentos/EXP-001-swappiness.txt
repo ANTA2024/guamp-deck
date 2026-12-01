@@ -1,0 +1,20 @@
+# EXP-001-swappiness  2026-11-26T23:51:17  ruta=/proc/sys/vm/swappiness  A=100  B=60  n=10  valor original=100
+confirmacion: valor final=100 (original 100)
+
+## A1 baseline  valor=100  bateria=93%  temp=30.8C  MemAvailable=2107MB
+Ajustes: n=10 mediana=626 ms  IQR=[619,634]  min=618 max=651  datos=[638, 622, 619, 630, 618, 631, 634, 651, 618, 620]
+Termux: n=10 mediana=284 ms  IQR=[272,289]  min=263 max=292  datos=[289, 292, 263, 288, 272, 282, 269, 285, 291, 284]
+
+## B cambio  valor=60  bateria=93%  temp=31.1C  MemAvailable=2106MB
+Ajustes: n=10 mediana=628 ms  IQR=[621,634]  min=606 max=641  datos=[606, 632, 621, 630, 622, 620, 626, 641, 634, 634]
+Termux: n=10 mediana=280 ms  IQR=[271,287]  min=262 max=297  datos=[280, 290, 271, 297, 281, 278, 266, 287, 262, 279]
+
+## A2 restauracion  valor=100  bateria=94%  temp=31.5C  MemAvailable=2110MB
+Ajustes: n=10 mediana=632 ms  IQR=[618,638]  min=593 max=652  datos=[622, 643, 633, 593, 601, 631, 618, 638, 635, 652]
+Termux: n=10 mediana=280 ms  IQR=[273,284]  min=262 max=292  datos=[267, 284, 277, 283, 262, 292, 273, 283, 274, 284]
+
+DECISION Ajustes: mediana A1/A2=626/632, B=628  mejora=+0.2%  IQR separados=False
+
+DECISION Termux: mediana A1/A2=284/280, B=280  mejora=+1.0%  IQR separados=False
+
+VEREDICTO: B NO cumple la regla -> sin cambio persistente; se restauro el valor original

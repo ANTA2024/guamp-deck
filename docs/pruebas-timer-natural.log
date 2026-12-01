@@ -1,0 +1,28 @@
+# Timer natural 2026-11-27T00:27:08-03:00 v0.4.1 (hora de vencimiento NO modificada)
+    <long name="timer_end" value="1795750320321" />
+Night mode: yes
+tras recreacion (night yes):
+    <boolean name="timer_running" value="true" />
+Night mode: no
+/system/bin/sh: syntax error: unexpected '('
+alarma tras terminar proceso:
+Batch{df7dae2 num=1 start=355415872 end=355415872 flgs=0x5}:
+    RTC_WAKEUP #0: Alarm{4053e73 type 0 when 1795750320321 app.guamp.deck}
+      tag=*walarm*:app.guamp.deck/.TimerReceiver
+      type=0 expectedWhenElapsed=+4m43s67ms expectedMaxWhenElapsed=+4m43s67ms whenElapsed=+4m43s67ms maxWhenElapsed=+4m43s67ms when=2026-11-27 00:32:00.321
+      window=0 repeatInterval=0 count=0 flags=0x5
+      operation=PendingIntent{f34d130: PendingIntentRecord{c59e1a9 app.guamp.deck broadcastIntent}}
+Batch{6bcc32e num=7 start=356520981 end=356552744 flgs=0xc}:
+    RTC #6: Alarm{e5f90b2 type 1 when 1795751425430 com.motorola.lifetimedata}
+      tag=*alarm*:com.motorola.lifetimedata.action.LOG_DATA
+  mWakefulness=Dozing
+pid_rc=1
+1
+date: Unknown option 'Iseconds' (see "date --help")
+== tras vencimiento ()
+    <long name="timer_rem" value="0" />
+    <boolean name="timer_running" value="false" />
+notificaciones activas id=10 de guamp:
+1
+  mWakefulness=Awake
+Failed to write while dumping service power: Broken pipe

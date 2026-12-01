@@ -1,0 +1,29 @@
+== verificacion rc2 01:19:26     versionName=0.5.0-rc2
+pick 36 376
+estado: ['MODELO qwen2.5-0.5b-instruct-q4_k_m · 468 MB ESTADO LISTO · RAM 553 MB · ctx 2048 VELOC. cargado en 2.292 s BATERÍA 30.5 °C (límite 42)']
+pid motor: 24386
+sockets en escucha del motor (ss):
+Cannot open netlink socket: Permission denied
+LISTEN      0      0      127.0.0.1:41937              0.0.0.0:*                  
+Cannot open netlink socket: Permission denied
+puerto: 41937
+sin clave -> HTTP 401  | clave incorrecta -> HTTP 401
+pick 364 376
+foco EditText 32 881
+pick 32 997
+CPU motor generando:  24386 u0_a312      20   0  11G 559M 336M S  0.0  15.0   0:13.81 libllama_server.so -m /storage/emulated/0/Android/data/app.guamp.deck/files/models/qwen2.5-0.5b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 41937 -c 2048 -t 4 -C 0xF0 --cpu-strict 1 --api-key-file /data/user/0/app.guamp.deck/cache/ai.key --no-webui -np 1 --no-warmup
+NO
+tras DETENER: ['MODELO qwen2.5-0.5b-instruct-q4_k_m · 468 MB ESTADO LISTO · RAM 559 MB · ctx 2048 VELOC. gen 17.1 t/s · prompt 32.3 t/s · 18 tok · 1er token']
+CPU motor tras DETENER:  24386 u0_a312      20   0  11G 559M 336M S  0.0  15.0   0:13.82 libllama_server.so -m /storage/emulated/0/Android/data/app.guamp.deck/files/models/qwen2.5-0.5b-instruct-q4_k_m.gguf --host 127.0.0.1 --port 41937 -c 2048 -t 4 -C 0xF0 --cpu-strict 1 --api-key-file /data/user/0/app.guamp.deck/cache/ai.key --no-webui -np 1 --no-warmup
+-- huerfanos: force-stop con el modelo cargado
+motor tras force-stop: 0 proceso(s)
+motor tras reabrir la app (barrido): 0 proceso(s)
+== DETENER (intento con historia larga, MAX 512) 01:20:38
+pick 36 376
+pick 364 376
+pick 364 376
+pick 32 997
+CPU generando: 3.5% CPU
+NO
+CPU 3 s tras DETENER: 0.0% CPU
+procesos motor tras DESCARGAR: 0

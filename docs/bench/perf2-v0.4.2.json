@@ -1,0 +1,42 @@
+{
+ "inicio": {
+  "temp_bat_dC": "313",
+  "pss_portada_KB": 19822
+ },
+ "LEER": {
+  "pss_KB": 43237
+ },
+ "JUGAR": {
+  "pss_KB": 43007
+ },
+ "EXPLORAR": {
+  "pss_KB": 42780
+ },
+ "MEDIA": {
+  "pss_KB": 42806
+ },
+ "LAB": {
+  "pss_KB": 42699
+ },
+ "TOOLS": {
+  "pss_KB": 43509
+ },
+ "fluidez": {
+  "frames": 1109,
+  "janky": [
+   28,
+   "2.52%"
+  ],
+  "50th": "5ms",
+  "90th": "10ms",
+  "95th": "12ms",
+  "99th": "20ms"
+ },
+ "cpu_idle": "+0% 16731/app.guamp.deck: 0% user + 0% kernel",
+ "wakelocks_guamp": "0",
+ "fin": {
+  "temp_bat_dC": "313",
+  "pss_KB": 43304,
+  "segundos": 115
+ }
+}

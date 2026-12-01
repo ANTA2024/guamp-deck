@@ -1,0 +1,12 @@
+*.jks
+*.keystore
+*.pass
+apks/
+backup/
+build/
+evidence/*.raw
+keys/
+lineage-oficial-*/
+native/
+out/
+testdata/

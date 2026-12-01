@@ -1,0 +1,41 @@
+# auditoria de reposo (solo lectura) 2026-11-27T00:17:21-03:00
+## wake locks activos
+Wake Locks: size=0
+Local Screen Lock Wake Locks: size=0
+Desktop Bright Wake Locks: size=0
+  11-26 23:08:04.468 - 1000 - ACQ SCREEN_FROZEN (partial)
+  11-26 23:08:04.979 - 1000 - REL SCREEN_FROZEN
+  11-26 23:08:07.733 - 1000 - ACQ SCREEN_FROZEN (partial)
+  11-26 23:08:08.018 - 1000 - REL SCREEN_FROZEN
+  11-26 23:20:34.313 - 1000 - ACQ SCREEN_FROZEN (partial)
+## top PSS (dumpsys meminfo, resumen)
+Total PSS by process:
+    200,497K: system (pid 1952)
+    116,873K: org.kiwix.kiwixmobile.standalone (pid 25869 / activities)
+     97,746K: com.google.android.gms (pid 7994)
+     73,069K: com.android.systemui (pid 2635)
+     68,932K: org.koreader.launcher.fdroid (pid 10461 / activities)
+     68,716K: org.videolan.vlc (pid 26156)
+     60,177K: com.android.vending (pid 7404)
+     57,564K: com.android.settings (pid 22427 / activities)
+     56,571K: com.google.android.inputmethod.latin (pid 11082)
+     54,957K: com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1 (pid 25977)
+     50,630K: com.motorola.launcher3 (pid 12240 / activities)
+     42,446K: com.motorola.livewallpaper2 (pid 2741)
+     34,660K: com.google.android.apps.docs (pid 8571)
+     33,771K: com.android.vending:background (pid 7645)
+     32,524K: surfaceflinger (pid 1235)
+## alarmas por paquete (top)
+  Alarm Stats:
+## procesos totales: 674  paquetes habilitados: 328
+## apps del fabricante/Google residentes (RSS MB)
+203 MB com.google.android.gms
+147 MB com.google.android.inputmethod.latin
+133 MB com.motorola.launcher3
+124 MB com.google.android.apps.docs
+103 MB com.google.android.permissioncontroller
+98 MB com.motorola.genie
+90 MB com.motorola.livewallpaper2
+88 MB com.google.android.providers.media.module
+86 MB com.google.android.apps.photos
+83 MB com.motorola.motocare

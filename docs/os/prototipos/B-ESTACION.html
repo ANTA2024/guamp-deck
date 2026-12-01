@@ -1,0 +1,26 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>B · ESTACIÓN</title>
+<style>
+:root{--bg:#0e0f0d;--fg:#e9e7df;--dim:#8d8b80;--sig:#c8ff3d;--line:#2a2b26}
+body{margin:0;background:#050505;font-family:ui-monospace,Consolas,monospace;color:var(--fg);display:flex;gap:24px;flex-wrap:wrap;justify-content:center;padding:24px}
+.ph{width:360px;height:800px;background:var(--bg);position:relative;overflow:hidden}
+.top{display:flex;justify-content:space-between;padding:20px 22px;font-size:15px;color:var(--dim);letter-spacing:.08em}
+.big{font:700 112px/0.9 "Arial Narrow",Impact,sans-serif;letter-spacing:-.03em;padding:6px 22px;color:var(--fg)}
+.big sup{font-size:22px;color:var(--sig);letter-spacing:.1em;vertical-align:top;font-family:ui-monospace,monospace}
+.sub{padding:0 22px 18px;color:var(--dim);font-size:16px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.t{background:var(--bg);aspect-ratio:1;padding:12px;display:flex;flex-direction:column;justify-content:space-between;font-size:15px;letter-spacing:.06em}
+.t i{width:34px;height:34px;border:2px solid var(--fg);border-radius:50%;display:block;position:relative}
+.t:nth-child(2) i{border-radius:0}.t:nth-child(3) i{border-radius:50% 0}.t:nth-child(4) i{border-radius:0 50%}.t:nth-child(5) i{transform:rotate(45deg);border-radius:0}.t:nth-child(6) i{border-radius:50% 50% 0 0}
+.t.on{background:var(--sig);color:#000}.t.on i{border-color:#000}
+.row{display:flex;justify-content:space-between;padding:16px 22px;border-bottom:1px solid var(--line);font-size:18px}
+.row b{color:var(--sig);font-weight:400}
+.dots{padding:18px 22px;color:var(--sig);letter-spacing:.3em;font-size:14px}
+</style></head><body>
+<div class="ph"><div class="top"><span>GUAMP//DECK</span><span>21:40 · 78%</span></div>
+<div class="big">LEER<sup>12</sup></div><div class="sub">Último: Don Quijote · cap. 8<br>Pulsa para continuar</div>
+<div class="grid"><div class="t on"><i></i>LEER</div><div class="t"><i></i>JUGAR</div><div class="t"><i></i>SABER</div><div class="t"><i></i>ESCUCHAR</div><div class="t"><i></i>HACER</div><div class="t"><i></i>TALLER</div></div>
+<div class="dots">● ○ ○</div></div>
+<div class="ph"><div class="top"><span>◂ LEER</span><span>12 TÍTULOS</span></div>
+<div class="row"><span>Don Quijote</span><b>62%</b></div><div class="row"><span>Frankenstein</span><b>— </b></div><div class="row"><span>Ficciones</span><b>14%</b></div><div class="row"><span>El origen de las especies</span><b>—</b></div><div class="row"><span>Meditaciones</span><b>100%</b></div>
+<div style="padding:22px;color:var(--dim);font-size:15px">Mando: ▲▼ mover · A abrir · B volver</div></div>
+</body></html>

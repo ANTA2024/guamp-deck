@@ -1,0 +1,48 @@
+# Medidas v0.3.0 2026-11-26T23:20:58-03:00
+## HOME predeterminado
+com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher
+## arranque en frio x5 (am start -W)
+TotalTime: 375
+TotalTime: 326
+TotalTime: 323
+TotalTime: 315
+TotalTime: 323
+## memoria en portada
+        TOTAL    28337    22160      472      341    28337    19961    11907     4258
+           Java Heap:     1380                           9452
+         Native Heap:     8704                           9348
+           TOTAL PSS:    28337            TOTAL RSS:   139424       TOTAL SWAP PSS:      341
+## gfxinfo portada (jank real del renderizado)
+Total frames rendered: 2
+Janky frames: 1 (50.00%)
+50th percentile: 150ms
+90th percentile: 150ms
+95th percentile: 150ms
+99th percentile: 150ms
+50th gpu percentile: 4950ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
+## SSH Nodo Base
+SSH-2.0-OpenSSH_10.6
+## sha256 service.d vs backup
+c1341aaa327d776b
+c1341aaa327d776b
+## sensores
+Sensor List:
+## Launcher3 de Motorola, misma metrica
+           TOTAL PSS:    49471            TOTAL RSS:   160104       TOTAL SWAP PSS:     5314
+## arranque en frio Launcher3 x5
+TotalTime: 676
+TotalTime: 636
+TotalTime: 647
+TotalTime: 639
+TotalTime: 630
+## GUAMP otra tanda x5
+TotalTime: 254
+TotalTime: 281
+TotalTime: 281
+TotalTime: 244
+TotalTime: 238
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+           TOTAL PSS:    23719            TOTAL RSS:   129740       TOTAL SWAP PSS:      338

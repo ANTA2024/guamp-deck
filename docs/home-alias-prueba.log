@@ -1,0 +1,11 @@
+== estado inicial: HOME=com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher
+== 1) ensayo de reversion (sin cambios reales)
+HOME tras ensayo=com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher  alias=2
+== 2) activar alias y fijar GUAMP como HOME
+HOME=app.guamp.deck/.HomeAlias
+== 3) pulsar Home
+en primer plano: app.guamp.deck/.HomeAlias
+tras Back+Home: app.guamp.deck/.HomeAlias
+== 4) REVERTIR
+HOME final=com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher  en primer plano=com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher
+REVERSION OK: Motorola es el HOME predeterminado

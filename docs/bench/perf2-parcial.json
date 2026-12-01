@@ -1,0 +1,42 @@
+{
+ "inicio": {
+  "temp_bat_dC": "310",
+  "pss_portada_KB": 27790
+ },
+ "LEER": {
+  "pss_KB": 50704
+ },
+ "JUGAR": {
+  "pss_KB": 50569
+ },
+ "EXPLORAR": {
+  "pss_KB": 50468
+ },
+ "MEDIA": {
+  "pss_KB": 50532
+ },
+ "LAB": {
+  "pss_KB": 50502
+ },
+ "TOOLS": {
+  "pss_KB": 51382
+ },
+ "fluidez": {
+  "frames": 1134,
+  "janky": [
+   189,
+   "16.67%"
+  ],
+  "50th": "5ms",
+  "90th": "18ms",
+  "95th": "18ms",
+  "99th": "23ms"
+ },
+ "cpu_idle": "SIN DATOS",
+ "wakelocks_guamp": "0",
+ "fin": {
+  "temp_bat_dC": "309",
+  "pss_KB": 51149,
+  "segundos": 115
+ }
+}

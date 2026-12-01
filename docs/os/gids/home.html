@@ -1,0 +1,38 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GIDS · Home</title>
+<link rel="stylesheet" href="gids.css"><script src="icons.js"></script>
+<style>
+.clock{padding:var(--s2) var(--s4) 0}
+.clock .display{font-size:72px}
+.vit{display:flex;gap:var(--s5);padding:var(--s2) var(--s4) var(--s4);font:600 16px var(--f-body);color:var(--dim)}
+.vit span{display:flex;align-items:center;gap:6px}
+.resume{margin:0 var(--s4);display:flex;gap:var(--s4);align-items:stretch;border-top:2px solid var(--tx);padding-top:var(--s3)}
+.cover{width:76px;height:108px;background:#B8431F;color:#fff;padding:8px;font:700 17px/1.05 var(--f-head);display:flex;align-items:flex-end;flex:none}
+.resume .t{flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.mods{margin-top:var(--s4);border-top:2px solid var(--tx)}
+.mods .g{display:grid;grid-template-columns:1fr 1fr}
+.m{height:80px;display:flex;align-items:center;gap:var(--s3);padding:0 var(--s4);border-bottom:1px solid var(--rule);font:700 22px var(--f-head);letter-spacing:.02em;text-transform:uppercase}
+.m:nth-child(odd){border-right:1px solid var(--rule)}
+.m small{display:block;font:500 16px var(--f-body);text-transform:none;letter-spacing:0;color:var(--dim)}
+.m.focus small{color:var(--on-sig)}
+</style></head><body>
+<div class="ph">
+  <div class="status"><span>GUAMP//DECK</span><span>78 %</span></div>
+  <div class="clock"><div class="label">Viernes 27 noviembre</div><div class="display num">21:40</div></div>
+  <div class="vit"><span><svg class="i"><use href="#i-bat"/></svg>78 %</span><span><svg class="i"><use href="#i-temp"/></svg>34 °</span><span><svg class="i"><use href="#i-disco"/></svg>40 GB libres</span></div>
+  <div class="resume">
+    <div class="cover">Don Quijote</div>
+    <div class="t"><div><div class="label sig">Retomar · Leer</div><div class="title" style="margin-top:4px">Capítulo 8</div><div class="dim">Cervantes · 62 %</div></div>
+      <div><div class="meter"><i style="width:62%"></i></div><div class="btn pri" style="margin-top:var(--s2);width:100%">Continuar</div></div></div>
+  </div>
+  <div class="mods"><div class="g">
+    <div class="m focus"><svg class="i"><use href="#i-leer"/></svg><div>Leer<small>12 libros</small></div></div>
+    <div class="m"><svg class="i"><use href="#i-jugar"/></svg><div>Jugar<small>4 juegos</small></div></div>
+    <div class="m"><svg class="i"><use href="#i-saber"/></svg><div>Saber<small>2 enciclopedias</small></div></div>
+    <div class="m"><svg class="i"><use href="#i-oir"/></svg><div>Oír<small>audio y vídeo</small></div></div>
+    <div class="m"><svg class="i"><use href="#i-ia"/></svg><div>Intelligence<small>local</small></div></div>
+    <div class="m"><svg class="i"><use href="#i-lab"/></svg><div>Lab<small>Linux · SSH</small></div></div>
+    <div class="m"><svg class="i"><use href="#i-tools"/></svg><div>Tools<small>diagnóstico</small></div></div>
+    <div class="m"><svg class="i"><use href="#i-sistema"/></svg><div>Sistema<small>ajustes</small></div></div>
+  </div></div>
+  <div class="nav"><div class="on"><svg class="i"><use href="#i-inicio"/></svg>Inicio</div><div><svg class="i"><use href="#i-buscar"/></svg>Buscar</div><div><svg class="i"><use href="#i-sistema"/></svg>Sistema</div></div>
+</div></body></html>

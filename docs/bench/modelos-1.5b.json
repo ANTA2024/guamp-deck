@@ -1,0 +1,79 @@
+{
+ "tareas": {
+  "comprension": {
+   "ok": true,
+   "ttft_s": 6.26,
+   "gen_tps": 6.9,
+   "prompt_tps": 10.1,
+   "tokens": 15,
+   "respuesta": "María dejó las llaves en la mesa de la cocina."
+  },
+  "resumen": {
+   "ok": true,
+   "ttft_s": 8.08,
+   "gen_tps": 6.8,
+   "prompt_tps": 10.0,
+   "tokens": 51,
+   "respuesta": "La fotosíntesis es el proceso de plantas, algas y bacterias que transforma luz solar, agua y dióxido de carbono en glucosa y oxígeno, siendo esencial para la cadena alimentaria."
+  },
+  "instrucciones": {
+   "ok": false,
+   "ttft_s": 3.13,
+   "gen_tps": 6.9,
+   "prompt_tps": 10.0,
+   "tokens": 11,
+   "respuesta": "Tropical, Manzana, Durazno"
+  },
+  "extraccion": {
+   "ok": true,
+   "ttft_s": 5.61,
+   "gen_tps": 6.8,
+   "prompt_tps": 10.0,
+   "tokens": 53,
+   "respuesta": "Aquí tienes el JSON con las claves nombre, ciudad y profesión:\n\n```json\n{\n  \"nombre\": \"Pedro Gómez\",\n  \"ciudad\": \"Valencia\",\n  \"profesión\": \"ingeniero\"\n}\n```"
+  },
+  "correccion": {
+   "ok": true,
+   "ttft_s": 4.52,
+   "gen_tps": 6.9,
+   "prompt_tps": 10.0,
+   "tokens": 22,
+   "respuesta": "Ayer fuimos a la playa y nos divertimos muy buen día, ¿si vamos otra vez?"
+  },
+  "traduccion": {
+   "ok": true,
+   "ttft_s": 2.54,
+   "gen_tps": 6.9,
+   "prompt_tps": 9.9,
+   "tokens": 15,
+   "respuesta": "\"Tomorrow we will go to the market to buy bread and fruit.\""
+  },
+  "factual": {
+   "ok": true,
+   "ttft_s": 3.23,
+   "gen_tps": 6.9,
+   "prompt_tps": 10.0,
+   "tokens": 22,
+   "respuesta": "La capital de Francia es París. Un año bisiesto tiene 366 días."
+  },
+  "razonamiento": {
+   "ok": false,
+   "ttft_s": 4.02,
+   "gen_tps": 6.8,
+   "prompt_tps": 10.0,
+   "tokens": 2,
+   "respuesta": "2"
+  }
+ },
+ "modelo": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+ "memavail_inicio_MB": 2081,
+ "bat_inicio_C": 30.7,
+ "ctx": 2048,
+ "carga_s": 3.2,
+ "rss_pico_MB": 1211,
+ "bat_fin_C": 32.3,
+ "memavail_fin_MB": 1935,
+ "estable_tras_pruebas": true,
+ "aciertos": "6/8",
+ "segundos_lote": 69
+}

@@ -1,0 +1,9 @@
+GUAMP//DECK
+Copyright 2026 ANTA2024
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Third-party software is NOT bundled in this repository. The optional on-device LLM
+feature (docs/INTELLIGENCE.md) expects you to build llama.cpp (MIT) and obtain models
+yourself, each under its own license. Sample media shown in screenshots
+(e.g. "Big Buck Bunny", Blender Foundation, CC BY 3.0) is not included.

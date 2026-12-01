@@ -1,0 +1,35 @@
+# sondas aceleracion 2026-11-27T01:12:48-03:00 (solo lectura)
+## vulkan (cmd gpu vkjson) extensiones/limites clave
+               "extensionName" : "VK_KHR_shader_float16_int8"
+               "extensionName" : "VK_KHR_storage_buffer_storage_class"
+               "maxComputeSharedMemorySize" : 16384
+               "maxStorageBufferRange" : 536870912
+               "shaderFloat16" : 1
+            "apiVersion" : 4198528
+            "deviceName" : "Adreno (TM) 610"
+            "driverVersion" : 2149539840
+            "shaderFloat16Int8FeaturesKHR" : {
+            "storageBuffer16BitAccess" : 0
+            "subgroupSize" : 64
+         "VK_KHR_shader_float16_int8" : {
+## GL
+GLES: Qualcomm, Adreno (TM) 610, OpenGL ES 3.2 V@0502.0 (GIT@704ecd9a2b, Ib3f3e69395, 1609240670) (Date:12/29/20)
+## vendor libs aceleracion
+libOpenCL.so
+libadsprpc.so
+libcdsp_default_listener.so
+libcdsprpc.so
+libhexagon_nn_stub.so
+libllvm-qcom.so
+libsysmon_cdsp_skel.so
+gralloc.bengal.so
+gralloc.default.so
+vulkan.adreno.so
+## NNAPI
+bengal
+adreno
+## nodos DSP
+crw-rw-r-- 1 system system u:object_r:vendor_qdsp_device:s0  502,   0 1970-09-12 04:13 /dev/adsprpc-smd
+crw-r--r-- 1 system system u:object_r:vendor_xdsp_device:s0  502,   1 1970-09-12 04:13 /dev/adsprpc-smd-secure
+crw-rw-r-- 1 system system u:object_r:ion_device:s0           10,  63 1970-09-12 04:13 /dev/ion
+/system/bin/sh: no closing quote

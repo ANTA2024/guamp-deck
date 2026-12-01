@@ -1,0 +1,48 @@
+/* GUAMP INDUSTRIAL DESIGN SYSTEM (GIDS) v0.1 — tokens y componentes. 1 px CSS = 1 dp. Sin blur, sin sombras, sin animación permanente. */
+:root{
+  /* NOCHE (sistema) */
+  --bg:#0F100E; --surf:#1A1C18; --line:#4A4D44; --rule:#2B2D27;
+  --tx:#ECEAE0; --dim:#B4B2A6; --sig:#C8FF3D; --on-sig:#0F100E; --warn:#FF7A66;
+  /* escala: 4 · 8 · 12 · 16 · 24 · 32 · 48 */
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;
+  /* tipografía (sp): display 56 · title 28 · body 18 · label 16 (mínimo) */
+  --f-head:"Roboto Condensed","Arial Narrow","Helvetica Neue",sans-serif;
+  --f-body:Roboto,"Segoe UI",Arial,sans-serif;
+  --f-num:"Roboto Condensed","Arial Narrow",sans-serif;
+}
+.paper{--bg:#EFE7D6;--surf:#E4DAC4;--line:#8A7F6A;--rule:#CFC4AC;--tx:#1D1A14;--dim:#51493C;--sig:#A63A18;--on-sig:#FFFFFF;--warn:#A63A18;
+  --f-head:Georgia,"Noto Serif","Times New Roman",serif;--f-body:Georgia,"Noto Serif",serif;--f-num:Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--tx);font:400 18px/1.35 var(--f-body);-webkit-font-smoothing:antialiased}
+.ph{width:360px;height:800px;position:relative;overflow:hidden;background:var(--bg);color:var(--tx)}
+.ph.land{width:800px;height:360px}
+svg.i{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;flex:none}
+/* tipografía */
+.display{font:700 56px/.95 var(--f-head);letter-spacing:-.01em}
+.title{font:700 28px/1.05 var(--f-head)}
+.label{font:600 16px/1.2 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+.dim{color:var(--dim)}.sig{color:var(--sig)}
+.num{font-family:var(--f-num);font-weight:700;font-variant-numeric:tabular-nums}
+/* barra de estado del sistema (24 dp) */
+.status{height:24px;display:flex;justify-content:space-between;align-items:center;padding:0 var(--s4);font:600 14px var(--f-body);color:var(--dim)}
+/* filas: objetivo ≥48 dp, separadas por filete, sin caja */
+.row{min-height:56px;display:flex;align-items:center;gap:var(--s4);padding:var(--s2) var(--s4);border-bottom:1px solid var(--rule)}
+.row .grow{flex:1;min-width:0}
+.row .end{color:var(--dim);font:600 16px var(--f-num)}
+/* estado de foco (D-pad): inversión + contorno de 3 dp. Se ve sin color. */
+.focus{background:var(--sig);color:var(--on-sig);outline:3px solid var(--sig);outline-offset:-3px}
+.focus .dim,.focus .end,.focus .label{color:var(--on-sig)}
+/* botones */
+.btn{min-height:48px;min-width:48px;padding:0 var(--s4);display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);font:700 17px var(--f-head);letter-spacing:.04em;text-transform:uppercase;border:2px solid var(--tx);color:var(--tx);background:transparent}
+.btn.pri{background:var(--sig);border-color:var(--sig);color:var(--on-sig)}
+.chip{min-height:48px;padding:0 var(--s4);display:inline-flex;align-items:center;gap:var(--s2);border:2px solid var(--line);font:600 16px var(--f-body);color:var(--tx)}
+.chip.on{border-color:var(--sig);color:var(--sig)}
+/* medidor lineal (sin gradientes) */
+.meter{height:8px;background:var(--rule);position:relative}.meter>i{position:absolute;left:0;top:0;bottom:0;background:var(--sig)}
+/* barra de navegación inferior: 3 destinos máximo, 56 dp */
+.nav{position:absolute;left:0;right:0;bottom:0;height:56px;display:flex;border-top:2px solid var(--tx);background:var(--bg)}
+.nav>div{flex:1;display:flex;align-items:center;justify-content:center;gap:var(--s2);font:700 16px var(--f-head);letter-spacing:.08em;text-transform:uppercase}
+.nav>.on{background:var(--tx);color:var(--bg)}
+/* leyenda de mando */
+.pad{display:flex;gap:var(--s5);padding:var(--s2) var(--s4);font:600 16px var(--f-body);color:var(--dim)}
+.pad b{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border:2px solid var(--tx);color:var(--tx);border-radius:50%;margin-right:6px;font:700 15px var(--f-head)}
