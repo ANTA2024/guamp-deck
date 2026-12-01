@@ -1,3 +1,5 @@
+> *Nota: las rutas `evidence/` citadas aquí pertenecen al repositorio de desarrollo y no se publican; hay 4 capturas en `docs/screenshots/`. / Paths under `evidence/` are not published; see `docs/screenshots/`.*
+
 # GUAMP//DECK v0.5.0-rc5 — guía breve de uso
 ## Qué es
 Un launcher/consola personal para el Moto G9 Play. Portada con 6 módulos: **LEER** (EPUB/PDF/cómics, importar, favoritos), **JUGAR** (RetroArch/PPSSPP; mantén pulsado un juego para su perfil), **EXPLORAR** (Kiwix, marcadores), **MEDIA** (música/vídeo), **LAB** (GUAMP Intelligence, Termux, estado del Nodo Base), **TOOLS** (Prueba de hardware, diagnóstico, sensores, GPS, perfiles, enfoque). Abajo: **APPS** (todas tus apps, buscador), **BUSCAR**, **AJUSTES**, **ORIGINAL** (abre el launcher de Motorola), **LECTURA/NOCHE** (tema). La tarjeta superior dice CONTINUAR (lectura) o REABRIR (juego/vídeo/ZIM: abre el archivo, no recupera partida).

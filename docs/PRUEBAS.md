@@ -1,3 +1,5 @@
+> *Nota: las rutas `evidence/` citadas aquí pertenecen al repositorio de desarrollo y no se publican; hay 4 capturas en `docs/screenshots/`. / Paths under `evidence/` are not published; see `docs/screenshots/`.*
+
 # Registro de pruebas (equipo real: moto g(9) play XT2083-1, Android 11; v0.2.0 y v0.3.0)
 
 Método: ADB + capturas reales (`evidence/`) + `uiautomator` para tocar elementos por texto. Sin simulador.

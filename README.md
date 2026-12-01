@@ -8,6 +8,13 @@ verify it **without Gradle**. Offline-first, no ads, no trackers. Documentation 
 > No external users, downloads or contributors yet. Not audited to a release standard
 > (independent adversarial audit of v0.2.0 scored 56/100; high findings fixed, not re-audited — `docs/AUDITORIA.md`).
 
+## Screenshots (real device, moto g(9) play, Android 11; UI text is in Spanish)
+| Home | Tools | Diagnostics | Lab |
+|---|---|---|---|
+| <img src="docs/screenshots/90-home.png" width="200"> | <img src="docs/screenshots/96-tools.png" width="200"> | <img src="docs/screenshots/48-diag-v4.png" width="200"> | <img src="docs/screenshots/07-lab-nodo.png" width="200"> |
+
+The full capture set from development is not published; older docs that mention `evidence/` refer to it.
+
 ## What is in here
 | Part | Where | State |
 |---|---|---|
@@ -31,7 +38,7 @@ The default debug key uses the well-known password `android` and must not be use
 The 37 KB figure in older notes was **v0.3.0** (8 source files). This snapshot (v0.7.0-os-s2, 21 source files, more modules and permissions) builds to ~103 KB.
 The `classes.dex` built from a clean clone is byte-identical to the one in the maintainer's v0.7.0-os-s2 release APK.
 That original APK is ~8.4 MB because it also bundles a self-compiled `llama-server` (arm64) for the optional on-device AI; **it is not in this repo** (see `docs/INTELLIGENCE.md`).
-Version code defaults to 1 (`VERSION`, `VERSION_CODE` env vars override).
+Defaults are `VERSION=0.7.0-os-s2`, `VERSION_CODE=16` (env vars override).
 
 ## Validation status
 Automated/ADB checks and screenshots are logged in `docs/PRUEBAS.md`. The physical acceptance checklist for rc5 (`docs/ACEPTACION-RC5.md`: touch, audio, cameras, GPS, OTG, microSD, gamepad, battery life, 72 h stability, TalkBack, AI models) is **entirely PENDING**. Treat those features as unverified.

@@ -1,3 +1,5 @@
+> *Nota: las rutas `evidence/` citadas aquí pertenecen al repositorio de desarrollo y no se publican; hay 4 capturas en `docs/screenshots/`. / Paths under `evidence/` are not published; see `docs/screenshots/`.*
+
 # Auditoría adversarial (subagente independiente, solo lectura)
 
 **v0.2.0: 56/100 — aprobación PARCIAL.** Funcionalidad 16/30 · Rendimiento 11/25 · Diseño 13/20 · Estabilidad 8/15 · Seguridad/reversibilidad 8/10.

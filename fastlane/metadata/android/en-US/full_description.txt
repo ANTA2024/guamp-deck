@@ -1,0 +1,3 @@
+GUAMP//DECK is a small, dependency-free launcher and toolbox for an older Android phone. Six modules (read, play, explore, media, lab, tools) open the apps you already have, plus built-in diagnostics, notes, focus timer and search. Offline-first, no ads, no tracker SDKs.
+
+Early and experimental: tested on a single device (moto g(9) play, Android 11). Several features are still pending physical validation. See the project README for limitations.

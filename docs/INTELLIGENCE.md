@@ -1,3 +1,5 @@
+> *Nota: las rutas `evidence/` citadas aquí pertenecen al repositorio de desarrollo y no se publican; hay 4 capturas en `docs/screenshots/`. / Paths under `evidence/` are not published; see `docs/screenshots/`.*
+
 # GUAMP Intelligence (v0.5.0-rc1)
 Chat de IA 100 % local dentro de GUAMP//DECK → LAB → *GUAMP Intelligence*.
 ## Arquitectura (decisión y motivos)

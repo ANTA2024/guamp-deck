@@ -1,0 +1,19 @@
+# DRAFT fdroiddata metadata - NOT submitted. See docs/fdroid/EVALUATION.md before sending anything.
+Categories:
+  - System
+License: Apache-2.0
+SourceCode: https://github.com/ANTA2024/guamp-deck
+IssueTracker: https://github.com/ANTA2024/guamp-deck/issues
+RepoType: git
+Repo: https://github.com/ANTA2024/guamp-deck.git
+Builds:
+  - versionName: 0.7.0-os-s2
+    versionCode: 16
+    commit: v0.7.0-os-s2
+    output: out/guamp-deck.apk
+    build:
+      - VERSION=0.7.0-os-s2 VERSION_CODE=16 ANDROID_SDK=$$SDK$$ bash tools/build.sh   # signing/aapt2 path to be adapted to the F-Droid buildserver
+AutoUpdateMode: None
+UpdateCheckMode: Tags
+CurrentVersion: 0.7.0-os-s2
+CurrentVersionCode: 16
