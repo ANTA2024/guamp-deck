@@ -11,15 +11,24 @@ VER="${VERSION:-0.7.0-os-s2}"; CODE="${VERSION_CODE:-16}"
 EXE=""; BAT=""; case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) EXE=".exe"; BAT=".bat";; esac
 [ -f "$AJ" ] || { echo "Missing $AJ (install platform android-${PLATFORM:-30})"; exit 1; }
 rm -rf build && mkdir -p build/classes build/gen out keys
+# Optional public variant with another application ID (e.g. APP_ID=io.github.anta2024.guampdeck). Java packages stay
+# app.guamp.deck; only the manifest package and the FileProvider authority are renamed, so it can be installed side by side.
+SRC=app/src; RENAME=""
+if [ -n "${APP_ID:-}" ] && [ "$APP_ID" != "app.guamp.deck" ]; then
+  mkdir -p build/appsrc && cp -r app/src/. build/appsrc/ && SRC=build/appsrc; RENAME="--rename-manifest-package $APP_ID"
+  sed -i "s/app\.guamp\.deck\.files/$APP_ID.files/g; s/app.guamp.deck.files/$APP_ID.files/g" build/appsrc/main/AndroidManifest.xml build/appsrc/main/java/app/guamp/deck/FileProv.java
+  # aapt2 does not expand android:targetActivity when renaming the package
+  sed -i 's/android:targetActivity="\.MainActivity"/android:targetActivity="app.guamp.deck.MainActivity"/' build/appsrc/main/AndroidManifest.xml
+fi
 KS="${KEYSTORE:-keys/guamp-debug.jks}"; export PW="${KS_PASS:-android}"
 if [ ! -f "$KS" ]; then
   keytool -genkeypair -keystore "$KS" -storepass "$PW" -keypass "$PW" \
     -alias guamp -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=GUAMP DECK debug" >/dev/null 2>&1
 fi
-"$BT/aapt2$EXE" compile --dir app/src/main/res -o build/res.zip
-"$BT/aapt2$EXE" link -o build/base.apk -I "$AJ" --manifest app/src/main/AndroidManifest.xml \
+"$BT/aapt2$EXE" compile --dir "$SRC/main/res" -o build/res.zip
+"$BT/aapt2$EXE" link -o build/base.apk -I "$AJ" --manifest "$SRC/main/AndroidManifest.xml" $RENAME \
   --min-sdk-version 24 --target-sdk-version 30 --version-code "$CODE" --version-name "$VER" -R build/res.zip --java build/gen
-javac --release 8 -g:none -Xlint:-options -classpath "$AJ" -d build/classes $(find app/src build/gen -name '*.java')
+javac --release 8 -g:none -Xlint:-options -classpath "$AJ" -d build/classes $(find "$SRC" build/gen -name '*.java')
 "$BT/d8$BAT" --lib "$AJ" --min-api 24 --release --output build $(find build/classes -name '*.class')
 (cd build && jar uf base.apk classes.dex)
 # Optional on-device LLM engine (docs/INTELLIGENCE.md): packaged only if you built it yourself.

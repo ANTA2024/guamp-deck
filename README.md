@@ -24,6 +24,16 @@ The full capture set from development is not published; older docs that mention 
 | ADB baseline / benchmark scripts (cold-start, memory, thermal, FPS) | `tools/baseline.sh`, `perf.py`, `emubench.py` | Used on the tested device; interleaved sampling |
 | Test logs and 4 representative screenshots | `docs/PRUEBAS.md`, `docs/bench/`, `docs/screenshots/` | Real device; the full capture set is not published |
 
+## Install
+**No APK is published yet.** A public build (application ID `io.github.anta2024.guampdeck`, signed with a dedicated key, SHA-256 published) will be attached to a release only after it is validated on a real device. Until then, build it yourself (below) and `adb install -r out/guamp-deck.apk`. A download button will appear here once a validated APK exists.
+The public variant installs side by side with the maintainer's personal build (`app.guamp.deck`).
+
+## Go back to your previous launcher
+GUAMP//DECK only becomes the home app if you choose it. To revert: Android Settings → Apps → Default apps → Home app → select your previous launcher, or uninstall GUAMP//DECK. (Home-role selection/restore is described in `docs/os/`; it has not been validated on devices other than the tested one.)
+
+## Report problems / compatibility
+Use [Issues](https://github.com/ANTA2024/guamp-deck/issues) (templates included) or [Discussions](https://github.com/ANTA2024/guamp-deck/discussions). Compatibility reports on other devices are the most useful contribution right now.
+
 ## Build
 Requirements: JDK 17+ (tested with 21), Android SDK with `platforms/android-30` and `build-tools/35.0.0`, bash.
 ```bash
@@ -31,7 +41,7 @@ export ANDROID_SDK=/path/to/android-sdk
 tools/build.sh            # -> out/guamp-deck.apk (signed with a throwaway debug key it creates in keys/)
 adb install -r out/guamp-deck.apk
 ```
-Use your own key with `KEYSTORE=/path/my.jks KS_PASS=... tools/build.sh`. Never commit keystores (`keys/` is git-ignored).
+Public variant: `APP_ID=io.github.anta2024.guampdeck tools/build.sh`. Use your own key with `KEYSTORE=/path/my.jks KS_PASS=... tools/build.sh`. Never commit keystores (`keys/` is git-ignored).
 The default debug key uses the well-known password `android` and must not be used for distribution.
 
 ## About APK size

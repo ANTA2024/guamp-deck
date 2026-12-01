@@ -25,3 +25,7 @@ jobs:
         run: bash tools/scan-secrets.sh
       - name: Build, verify APK, reproducibility
         run: ANDROID_SDK="$ANDROID_HOME" bash tools/verify-apk.sh
+      - name: Build public-ID variant (static check only)
+        run: |
+          APP_ID=io.github.anta2024.guampdeck ANDROID_SDK="$ANDROID_HOME" bash tools/build.sh >/dev/null
+          "$ANDROID_HOME/build-tools/35.0.0/aapt2" dump badging out/guamp-deck.apk | grep -q "package: name='io.github.anta2024.guampdeck'"

@@ -12,7 +12,7 @@ Builds:
     commit: v0.7.0-os-s2
     output: out/guamp-deck.apk
     build:
-      - VERSION=0.7.0-os-s2 VERSION_CODE=16 ANDROID_SDK=$$SDK$$ bash tools/build.sh   # signing/aapt2 path to be adapted to the F-Droid buildserver
+      - APP_ID=io.github.anta2024.guampdeck VERSION=0.7.0-os-s2 VERSION_CODE=16 ANDROID_SDK=$$SDK$$ bash tools/build.sh   # signing/aapt2 path to be adapted to the F-Droid buildserver
 AutoUpdateMode: None
 UpdateCheckMode: Tags
 CurrentVersion: 0.7.0-os-s2
